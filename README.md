@@ -35,7 +35,9 @@ Create a footer with your name and register number.
 Step 10:
 Publish the website in the LocalHost.
 
-PROGRAM :
+
 OUTPUT:
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/90f311a0-f694-4415-a774-db8dafcb2e35" />
+
 RESULT:
 The project for responsive web design in creating a clone of dribble.com is completed successfully.
